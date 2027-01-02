@@ -21,15 +21,23 @@ __d(function(g,r,i,a,m,e,d){"use strict";var t,n=Object.create,o=Object.definePr
 __d(function(g,r,i,a,m,e,d){"use strict";var t,o=Object.create,u=Object.defineProperty,c=Object.getOwnPropertyDescriptor,l=Object.getOwnPropertyNames,n=Object.getPrototypeOf,f=Object.prototype.hasOwnProperty,b=(t,o,n,b)=>{if(o&&"object"==typeof o||"function"==typeof o)for(let p of l(o))f.call(t,p)||p===n||u(t,p,{get:()=>o[p],enumerable:!(b=c(o,p))||b.enumerable});return t},p={};((t,o)=>{for(var c in o)u(t,c,{get:o[c],enumerable:!0})})(p,{useLayoutEffect:()=>y}),m.exports=(t=p,b(u({},"__esModule",{value:!0}),t));var s=((t,c,l)=>(l=null!=t?o(n(t)):{},b(!c&&t&&t.__esModule?l:u(l,"default",{value:t,enumerable:!0}),t)))(r(d[0])),y=globalThis?.document?s.useLayoutEffect:()=>{}},459,[2063]);
 __d(function (global, require, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, exports, dependencyMap) {
   module.exports = Object.assign({
+    "tabText": "Eg7t-a_tabText",
+    "tabContent": "Eg7t-a_tabContent",
     "nativeTabsContainer": "Eg7t-a_nativeTabsContainer",
     "navigationMenuTrigger": "Eg7t-a_navigationMenuTrigger",
-    "tabText": "Eg7t-a_tabText",
-    "tabBadge": "Eg7t-a_tabBadge",
-    "emptyTabBadge": "Eg7t-a_emptyTabBadge",
     "navigationMenuRoot": "Eg7t-a_navigationMenuRoot",
-    "tabContent": "Eg7t-a_tabContent"
+    "tabBadge": "Eg7t-a_tabBadge",
+    "emptyTabBadge": "Eg7t-a_emptyTabBadge"
   }, {
     unstable_styles: {
+      "tabText": {
+        "$$css": true,
+        "_": "Eg7t-a_tabText"
+      },
+      "tabContent": {
+        "$$css": true,
+        "_": "Eg7t-a_tabContent"
+      },
       "nativeTabsContainer": {
         "$$css": true,
         "_": "Eg7t-a_nativeTabsContainer"
@@ -38,9 +46,9 @@ __d(function (global, require, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, expor
         "$$css": true,
         "_": "Eg7t-a_navigationMenuTrigger"
       },
-      "tabText": {
+      "navigationMenuRoot": {
         "$$css": true,
-        "_": "Eg7t-a_tabText"
+        "_": "Eg7t-a_navigationMenuRoot"
       },
       "tabBadge": {
         "$$css": true,
@@ -49,14 +57,6 @@ __d(function (global, require, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, expor
       "emptyTabBadge": {
         "$$css": true,
         "_": "Eg7t-a_emptyTabBadge"
-      },
-      "navigationMenuRoot": {
-        "$$css": true,
-        "_": "Eg7t-a_navigationMenuRoot"
-      },
-      "tabContent": {
-        "$$css": true,
-        "_": "Eg7t-a_tabContent"
       }
     }
   }, {});
